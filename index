@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Paws Pet Supplies</title>
+<style>
+body {
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header {
+background:#ff914d;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav {
+background:#333;
+padding:10px;
+text-align:center;
+}
+
+nav a {
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.products {
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+padding:20px;
+}
+
+.product {
+background:white;
+margin:15px;
+padding:15px;
+border-radius:10px;
+width:220px;
+box-shadow:0 2px 5px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+.product img {
+width:100%;
+border-radius:8px;
+}
+
+button {
+background:#ff914d;
+border:none;
+padding:10px;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+footer {
+background:#333;
+color:white;
+text-align:center;
+padding:10px;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Happy Paws Pet Supplies 🐾</h1>
+<p>Everything your pets love!</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Shop</a>
+<a href="#">Contact</a>
+</nav>
+
+<section class="products">
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e">
+<h3>Dog Toy</h3>
+<p>$9.99</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1598137260494-9e8d52a4da41">
+<h3>Cat Scratcher</h3>
+<p>$14.99</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://images.unsplash.com/photo-1601758123927-196b5b06b9b6">
+<h3>Pet Bed</h3>
+<p>$29.99</p>
+<button>Add to Cart</button>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Happy Paws Pet Supplies</p>
+</footer>
+
+</body>
+</html>
